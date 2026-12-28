@@ -1,3 +1,12 @@
+task-scheduler (0.2.2-1) unstable; urgency=medium
+
+  * Fix packaging: correct repository URL, desktop entry filename, and
+    source path.
+  * Replace obsolete policykit-1 dependency with polkitd.
+  * Update Rust dependencies to current releases.
+
+ -- Task Scheduler authors <maintainers@example.invalid>  Mon, 17 Aug 2026 00:00:00 +0000
+
 task-scheduler (0.2.0-1) unstable; urgency=medium
 
   * Initial Debian packaging.
