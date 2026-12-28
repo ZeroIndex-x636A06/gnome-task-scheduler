@@ -8,13 +8,13 @@ sudo apt install build-essential debhelper devscripts cargo rustc \
   pkg-config libgtk-4-dev libadwaita-1-dev
 
 # Stage the debian/ tree at the repo root (dpkg-buildpackage expects it there)
-cp -r desktop/task-scheduler/packaging/deb/debian .
+cp -r packaging/deb/debian .
 
 # Build
 dpkg-buildpackage -b -uc -us
 
 # Install the produced .deb (one level up)
-sudo apt install ../task-scheduler_0.2.0-1_*.deb
+sudo apt install ../task-scheduler_*.deb
 ```
 
 The package:
